@@ -1,0 +1,39 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.log
+
+# ---- Virtual Environment ----
+venv/
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Face Recognition Data ----
+# Your training images (don’t upload student faces)
+dataset/
+processed_images/
+
+# ---- Models ----
+# Your trained LBPH model
+*.yml
+
+# Label map or encoding files
+*.npy
+
+# ---- Output Videos / Captured frames ----
+*.xlsx
+
+# ---- Misc ----
+*.bak
+*.tmp
+temp/
